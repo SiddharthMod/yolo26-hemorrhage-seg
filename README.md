@@ -55,8 +55,8 @@ Dataset: [github.com/White65534/BHSD](https://github.com/White65534/BHSD)
 ## Getting Started
 
 ```bash
-git clone https://github.com/SiddharthMod/BrainBleedSeg-YOLO26.git
-cd BrainBleedSeg-YOLO26
+git clone https://github.com/SiddharthMod/yolo26-hemorrhage-seg.git
+cd yolo26-hemorrhage-seg
 pip install ultralytics nibabel opencv-python scipy scikit-image pyvista tqdm
 ```
 
