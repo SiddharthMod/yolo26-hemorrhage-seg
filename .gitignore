@@ -1,0 +1,25 @@
+# extra scripts
+collect_slices.py
+filter_background.py
+split_dataset.py
+convert_masks.py
+eval_all.py
+visualize_3d.py
+visualize_slices.py
+
+# dataset — only data.yaml is tracked
+dataset/*
+!dataset/data.yaml
+
+# model weights
+model/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# outputs
+*.png
+*.gif

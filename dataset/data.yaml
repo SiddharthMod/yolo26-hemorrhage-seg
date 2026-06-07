@@ -1,0 +1,14 @@
+path: dataset
+train: images/train
+val: images/val
+masks_dir: labels
+
+nc: 6
+
+names:
+  0: background
+  1: epidural
+  2: intraparenchymal
+  3: intraventricular
+  4: subarachnoid
+  5: subdural
